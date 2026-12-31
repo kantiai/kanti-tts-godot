@@ -1,0 +1,9 @@
+* text=auto
+/README.md export-ignore
+/preview.png export-ignore
+/src export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/project.godot export-ignore
+/icon.svg export-ignore
+/icon128.png export-ignore
